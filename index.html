@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VELŌRA — Luxury Minimal Womenswear</title>
+  <meta name="description" content="VELŌRA — Luxury minimal womenswear. Feminine essentials designed for the modern woman." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- Top announcement -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>USA Shipping • Ships in 7–12 business days • Quiet luxury essentials</span>
+      <a href="shop.html">Shop now</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">VELŌRA</a>
+
+      <nav class="nav">
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="cart-link" href="cart.html">
+          Cart <span class="cart-count" data-cart-count>0</span>
+        </a>
+
+        <button class="mobile-btn" data-mobile-toggle aria-label="Open menu">
+          ☰
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" data-mobile-menu data-open="0">
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">Cart</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-left">
+        <div class="pill">Luxury Minimal • Feminine Essentials</div>
+        <h1>
+          Quiet luxury pieces<br />
+          made for the modern woman.
+        </h1>
+        <p>
+          VELŌRA is a minimal, feminine womenswear brand focused on clean silhouettes,
+          soft fabrics, and elevated everyday essentials.
+        </p>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="shop.html">Shop the Collection</a>
+          <a class="btn btn-ghost" href="about.html">Our Story</a>
+        </div>
+
+        <div class="hero-trust">
+          <div class="trust-item">
+            <strong>USA Shipping</strong>
+            <span>7–12 business days</span>
+          </div>
+          <div class="trust-item">
+            <strong>Luxury Minimal</strong>
+            <span>Capsule wardrobe</span>
+          </div>
+          <div class="trust-item">
+            <strong>Returns</strong>
+            <span>14 days (unused)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-image">
+          <span>
+            Hero Image Placeholder<br />
+            Add your brand photos later
+          </span>
+        </div>
+
+        <div class="hero-card">
+          <h3>Designed to look expensive.</h3>
+          <p>
+            Minimal lines. Feminine fit. Neutral palette.
+            Built for effortless styling.
+          </p>
+          <a class="link" href="shop.html">Explore pieces →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured products -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Featured Essentials</h2>
+        <a class="link" href="shop.html">View all →</a>
+      </div>
+
+      <div class="grid" data-featured-grid>
+        <!-- injected by app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Bundles -->
+  <section class="section alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>Luxury Bundles</h2>
+        <span class="muted">Save with curated outfits</span>
+      </div>
+
+      <div class="grid" data-bundles>
+        <!-- injected by app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Brand values -->
+  <section class="section">
+    <div class="container">
+      <div class="values">
+        <div class="value">
+          <h3>Minimal design</h3>
+          <p>Clean lines and timeless silhouettes that never go out of style.</p>
+        </div>
+        <div class="value">
+          <h3>Feminine fit</h3>
+          <p>Soft structure and flattering shapes made for everyday confidence.</p>
+        </div>
+        <div class="value">
+          <h3>Luxury feel</h3>
+          <p>Premium look without loud branding — the definition of quiet luxury.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo small">VELŌRA</div>
+        <p class="muted">
+          Luxury minimal womenswear designed for the modern woman.
+        </p>
+      </div>
+
+      <div>
+        <h4>Shop</h4>
+        <a href="shop.html">All Products</a>
+        <a href="shipping.html">Shipping</a>
+        <a href="returns.html">Returns</a>
+      </div>
+
+      <div>
+        <h4>Company</h4>
+        <a href="about.html">About</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div>
+        <h4>Legal</h4>
+        <a href="returns.html">Refund Policy</a>
+        <a href="shipping.html">Shipping Policy</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> VELŌRA. All rights reserved.</span>
+      <span class="muted">Built as a front-end demo</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ — VELŌRA</title>
+  <meta name="description" content="Frequently asked questions — VELŌRA." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- Top announcement -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>FAQ • Shipping • Returns • Sizing</span>
+      <a href="shop.html">Shop</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">VELŌRA</a>
+
+      <nav class="nav">
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="cart-link" href="cart.html">
+          Cart <span class="cart-count" data-cart-count>0</span>
+        </a>
+
+        <button class="mobile-btn" data-mobile-toggle aria-label="Open menu">
+          ☰
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" data-mobile-menu data-open="0">
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">Cart</a>
+    </div>
+  </header>
+
+  <!-- FAQ -->
+  <section class="page">
+    <div class="container">
+      <div class="box">
+        <h1>Frequently Asked Questions</h1>
+        <p class="muted">
+          Here are the most common questions about VELŌRA.
+        </p>
+
+        <div class="faq">
+
+          <details open>
+            <summary>Where do you ship?</summary>
+            <p>
+              We currently ship across the USA. International shipping may be added soon.
+            </p>
+          </details>
+
+          <details>
+            <summary>How long does shipping take?</summary>
+            <p>
+              Orders usually arrive within <b>7–12 business days</b>.  
+              In rare cases, it may take up to 15 business days.
+            </p>
+          </details>
+
+          <details>
+            <summary>Do you offer returns?</summary>
+            <p>
+              Yes. We accept returns within <b>14 days</b> of delivery.  
+              Items must be unworn, unused, and in original condition.
+            </p>
+          </details>
+
+          <details>
+            <summary>How do I track my order?</summary>
+            <p>
+              After your order ships, you will receive an email with a tracking link.
+            </p>
+          </details>
+
+          <details>
+            <summary>What if my item arrives damaged?</summary>
+            <p>
+              Contact us within 48 hours of delivery with a photo, and we’ll make it right.
+            </p>
+          </details>
+
+          <details>
+            <summary>How do I choose my size?</summary>
+            <p>
+              Each product page includes a simple size guide.  
+              If you’re between sizes, we recommend sizing up for comfort.
+            </p>
+          </details>
+
+          <details>
+            <summary>Is this a luxury brand?</summary>
+            <p>
+              VELŌRA is built around a luxury minimal aesthetic — elevated designs,
+              clean silhouettes, and feminine essentials at accessible pricing.
+            </p>
+          </details>
+
+        </div>
+
+        <div style="margin-top:18px; display:flex; gap:12px; flex-wrap:wrap;">
+          <a class="btn btn-primary" href="shop.html">Shop Now</a>
+          <a class="btn btn-ghost" href="contact.html">Still need help?</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo small">VELŌRA</div>
+        <p class="muted">
+          Luxury minimal womenswear designed for the modern woman.
+        </p>
+      </div>
+
+      <div>
+        <h4>Shop</h4>
+        <a href="shop.html">All Products</a>
+        <a href="shipping.html">Shipping</a>
+        <a href="returns.html">Returns</a>
+      </div>
+
+      <div>
+        <h4>Company</h4>
+        <a href="about.html">About</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div>
+        <h4>Legal</h4>
+        <a href="returns.html">Refund Policy</a>
+        <a href="shipping.html">Shipping Policy</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> VELŌRA. All rights reserved.</span>
+      <span class="muted">Built as a front-end demo</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+  <script src="app.js"></script>
+</body>
+</html>

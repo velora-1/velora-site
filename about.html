@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — VELŌRA</title>
+  <meta name="description" content="About VELŌRA luxury minimal womenswear." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- Top announcement -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Luxury minimal womenswear • USA shipping • Quiet luxury</span>
+      <a href="shop.html">Shop</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">VELŌRA</a>
+
+      <nav class="nav">
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="cart-link" href="cart.html">
+          Cart <span class="cart-count" data-cart-count>0</span>
+        </a>
+
+        <button class="mobile-btn" data-mobile-toggle aria-label="Open menu">
+          ☰
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" data-mobile-menu data-open="0">
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">Cart</a>
+    </div>
+  </header>
+
+  <!-- About page -->
+  <section class="page">
+    <div class="container">
+      <div class="box">
+        <h1>About VELŌRA</h1>
+        <p>
+          VELŌRA is a luxury minimal womenswear brand built for women who love clean silhouettes,
+          soft fabrics, and effortless feminine styling.
+        </p>
+
+        <p>
+          Our pieces are designed to feel elevated without being loud — a quiet luxury aesthetic
+          you can wear daily.
+        </p>
+
+        <div class="helpbox" style="margin-top:18px;">
+          <h4>Our Mission</h4>
+          <p>
+            To create a capsule wardrobe of feminine essentials that look expensive,
+            style easily, and make you feel confident — without overpaying.
+          </p>
+        </div>
+
+        <div class="helpbox">
+          <h4>Our Aesthetic</h4>
+          <p>
+            Minimal. Feminine. Neutral. Timeless.<br/>
+            Inspired by clean-girl looks, soft luxury, and modern elegance.
+          </p>
+        </div>
+
+        <div class="helpbox">
+          <h4>Quality Promise</h4>
+          <p>
+            We choose products based on fabric feel, fit, and clean finishing — so every piece
+            looks premium and photographs beautifully.
+          </p>
+        </div>
+
+        <div style="margin-top:18px; display:flex; gap:12px; flex-wrap:wrap;">
+          <a class="btn btn-primary" href="shop.html">Shop the Collection</a>
+          <a class="btn btn-ghost" href="contact.html">Contact Us</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo small">VELŌRA</div>
+        <p class="muted">
+          Luxury minimal womenswear designed for the modern woman.
+        </p>
+      </div>
+
+      <div>
+        <h4>Shop</h4>
+        <a href="shop.html">All Products</a>
+        <a href="shipping.html">Shipping</a>
+        <a href="returns.html">Returns</a>
+      </div>
+
+      <div>
+        <h4>Company</h4>
+        <a href="about.html">About</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div>
+        <h4>Legal</h4>
+        <a href="returns.html">Refund Policy</a>
+        <a href="shipping.html">Shipping Policy</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> VELŌRA. All rights reserved.</span>
+      <span class="muted">Built as a front-end demo</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+  <script src="app.js"></script>
+</body>
+</html>

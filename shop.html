@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop — VELŌRA</title>
+  <meta name="description" content="Shop VELŌRA luxury minimal womenswear." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- Top announcement -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>USA Shipping • Ships in 7–12 business days • Quiet luxury essentials</span>
+      <a href="index.html">Home</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">VELŌRA</a>
+
+      <nav class="nav">
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="cart-link" href="cart.html">
+          Cart <span class="cart-count" data-cart-count>0</span>
+        </a>
+
+        <button class="mobile-btn" data-mobile-toggle aria-label="Open menu">
+          ☰
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" data-mobile-menu data-open="0">
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">Cart</a>
+    </div>
+  </header>
+
+  <!-- Page -->
+  <section class="page">
+    <div class="container">
+      <div class="box">
+        <h1>Shop</h1>
+        <p>
+          Explore VELŌRA essentials designed for a luxury minimal capsule wardrobe.
+          Feminine silhouettes. Neutral palette. Quiet luxury.
+        </p>
+
+        <!-- Filters -->
+        <div class="filters" style="margin-top:18px;">
+          <div class="field">
+            <label>Search</label>
+            <input data-search type="text" placeholder="Search products..." />
+          </div>
+
+          <div class="field">
+            <label>Category</label>
+            <select data-category>
+              <option value="All">All</option>
+              <option value="Sets">Sets</option>
+              <option value="Basics">Basics</option>
+              <option value="Skirts">Skirts</option>
+              <option value="Dresses">Dresses</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label>Sort</label>
+            <select data-sort>
+              <option value="featured">Featured</option>
+              <option value="price-asc">Price: Low → High</option>
+              <option value="price-desc">Price: High → Low</option>
+              <option value="name-asc">Name: A → Z</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Products grid -->
+        <div class="grid" data-shop-grid style="margin-top:18px;">
+          <!-- injected by app.js -->
+        </div>
+
+        <!-- Bundles -->
+        <div style="margin-top:34px;">
+          <div class="section-head">
+            <h2>Bundles</h2>
+            <span class="muted">Curated outfits at a better price</span>
+          </div>
+
+          <div class="grid" data-bundles>
+            <!-- injected by app.js -->
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo small">VELŌRA</div>
+        <p class="muted">
+          Luxury minimal womenswear designed for the modern woman.
+        </p>
+      </div>
+
+      <div>
+        <h4>Shop</h4>
+        <a href="shop.html">All Products</a>
+        <a href="shipping.html">Shipping</a>
+        <a href="returns.html">Returns</a>
+      </div>
+
+      <div>
+        <h4>Company</h4>
+        <a href="about.html">About</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div>
+        <h4>Legal</h4>
+        <a href="returns.html">Refund Policy</a>
+        <a href="shipping.html">Shipping Policy</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> VELŌRA. All rights reserved.</span>
+      <span class="muted">Built as a front-end demo</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+  <script src="app.js"></script>
+</body>
+</html>

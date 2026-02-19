@@ -1,0 +1,179 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Returns & Refunds — VELŌRA</title>
+  <meta name="description" content="Returns & refund policy for VELŌRA." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- Top announcement -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Returns Policy • 14 days • Easy support</span>
+      <a href="shop.html">Shop</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">VELŌRA</a>
+
+      <nav class="nav">
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="cart-link" href="cart.html">
+          Cart <span class="cart-count" data-cart-count>0</span>
+        </a>
+
+        <button class="mobile-btn" data-mobile-toggle aria-label="Open menu">
+          ☰
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" data-mobile-menu data-open="0">
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">Cart</a>
+    </div>
+  </header>
+
+  <!-- Returns -->
+  <section class="page">
+    <div class="container">
+      <div class="box">
+        <h1>Returns & Refund Policy</h1>
+        <p class="muted">
+          Last updated: <b>2026</b>
+        </p>
+
+        <div class="helpbox">
+          <h4>Return window</h4>
+          <p>
+            We accept returns within <b>14 days</b> of delivery.
+          </p>
+        </div>
+
+        <div class="helpbox">
+          <h4>Return conditions</h4>
+          <p>
+            Items must be:
+          </p>
+          <ul>
+            <li>Unworn and unused</li>
+            <li>In original condition</li>
+            <li>With original packaging (if included)</li>
+          </ul>
+        </div>
+
+        <div class="helpbox">
+          <h4>Non-returnable items</h4>
+          <p>
+            The following items cannot be returned:
+          </p>
+          <ul>
+            <li>Final sale items</li>
+            <li>Gift cards</li>
+            <li>Items damaged due to customer misuse</li>
+          </ul>
+        </div>
+
+        <div class="helpbox">
+          <h4>Refunds</h4>
+          <p>
+            Once your return is received and inspected, refunds are processed within
+            <b>5–10 business days</b> back to your original payment method.
+          </p>
+        </div>
+
+        <div class="helpbox">
+          <h4>Return shipping</h4>
+          <p>
+            Return shipping costs are the responsibility of the customer unless the item arrived damaged or incorrect.
+          </p>
+        </div>
+
+        <div class="helpbox">
+          <h4>Damaged / wrong items</h4>
+          <p>
+            If your item arrives damaged or incorrect, contact us within <b>48 hours</b> of delivery with a photo.
+            We will replace it or refund it.
+          </p>
+        </div>
+
+        <div class="helpbox">
+          <h4>Need help?</h4>
+          <p>
+            Email us at:
+            <br />
+            <a href="mailto:support@velora-store.com">support@velora-store.com</a>
+          </p>
+        </div>
+
+        <div style="margin-top:18px; display:flex; gap:12px; flex-wrap:wrap;">
+          <a class="btn btn-primary" href="shop.html">Shop Now</a>
+          <a class="btn btn-ghost" href="contact.html">Contact Support</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo small">VELŌRA</div>
+        <p class="muted">
+          Luxury minimal womenswear designed for the modern woman.
+        </p>
+      </div>
+
+      <div>
+        <h4>Shop</h4>
+        <a href="shop.html">All Products</a>
+        <a href="shipping.html">Shipping</a>
+        <a href="returns.html">Returns</a>
+      </div>
+
+      <div>
+        <h4>Company</h4>
+        <a href="about.html">About</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div>
+        <h4>Legal</h4>
+        <a href="returns.html">Refund Policy</a>
+        <a href="shipping.html">Shipping Policy</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> VELŌRA. All rights reserved.</span>
+      <span class="muted">Built as a front-end demo</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+  <script src="app.js"></script>
+</body>
+</html>
